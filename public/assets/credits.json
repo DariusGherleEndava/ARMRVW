@@ -1,0 +1,37 @@
+[
+  {
+    "id": "arm-products-reference",
+    "title": "Arm products page",
+    "url": "https://www.arm.com/products",
+    "license": "Reference only",
+    "usage": "Visual style and product-language inspiration. No official Arm graphic assets are bundled."
+  },
+  {
+    "id": "lekiwi-ekumen",
+    "title": "Ekumen-OS LeKiwi repository",
+    "url": "https://github.com/Ekumen-OS/lekiwi",
+    "license": "Apache-2.0",
+    "usage": "Reference for LeKiwi, MuJoCo simulation, and robotics workflow context."
+  },
+  {
+    "id": "mujoco",
+    "title": "MuJoCo",
+    "url": "https://mujoco.org/",
+    "license": "Apache-2.0 for MuJoCo software",
+    "usage": "Simulation environment reference and optional local recording workflow."
+  },
+  {
+    "id": "raspberry-pi-5-wikimedia",
+    "title": "Raspberry Pi 5 board photograph",
+    "url": "https://commons.wikimedia.org/wiki/File:23551-raspberry-pi-5.jpg",
+    "license": "CC BY 2.0, attributed to SparkFun",
+    "usage": "Optional downloaded board image for local demo assets."
+  },
+  {
+    "id": "local-fallback-assets",
+    "title": "Local fallback SVG assets",
+    "url": "public/assets/*.svg",
+    "license": "Project-local generated illustrations",
+    "usage": "Checked-in fallback visuals used when online asset download is unavailable."
+  }
+]

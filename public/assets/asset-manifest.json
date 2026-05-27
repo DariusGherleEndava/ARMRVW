@@ -1,0 +1,21 @@
+{
+  "downloaded": [
+    {
+      "file": "public/assets/raspberry-pi-5.jpg",
+      "source": "Wikimedia Commons / SparkFun, CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/23551-raspberry-pi-5.jpg"
+    },
+    {
+      "file": "public/assets/lekiwi-readme.md",
+      "source": "Ekumen-OS LeKiwi repository, Apache-2.0",
+      "url": "https://raw.githubusercontent.com/Ekumen-OS/lekiwi/main/README.md"
+    }
+  ],
+  "failed": [],
+  "fallbacks": [
+    "public/assets/lekiwi-sim.svg",
+    "public/assets/lekiwi-physical.svg",
+    "public/assets/raspberry-pi-5.svg",
+    "public/assets/credits.json"
+  ]
+}
